@@ -78,7 +78,7 @@ func (h *Handler) search(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	// The search box asks for its results only.
-	if r.Header.Get("HX-Request") == "true" && r.Header.Get("HX-Target") == "site-results" {
+	if r.Header.Get("HX-Request") == "true" && r.Header.Get("HX-Target") == "div#site-results" {
 		h.renderBlock(w, "search.html", "site-results", page)
 		return
 	}

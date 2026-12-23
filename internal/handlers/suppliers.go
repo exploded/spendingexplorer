@@ -65,7 +65,7 @@ func (h *Handler) suppliers(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	// The search box asks for its results only.
-	if r.Header.Get("HX-Request") == "true" && r.Header.Get("HX-Target") == "search-results" {
+	if r.Header.Get("HX-Request") == "true" && r.Header.Get("HX-Target") == "div#search-results" {
 		h.renderBlock(w, "suppliers.html", "search-results", page)
 		return
 	}

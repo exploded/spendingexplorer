@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="htmx-config" content='{"includeIndicatorStyles": false}'>
+{{/* noSwap: htmx 4 swaps error responses by default; keep them off the page.
+     history reload: Back loads the page again instead of patching the old one,
+     which could leave controls dead. */}}
+<meta name="htmx-config" content='{"includeIndicatorCSS": false, "noSwap": [204, 304, "4xx", "5xx"], "history": "reload"}'>
 <title>{{template "title" .}} · Federal Spending Explorer</title>
 <meta name="description" content="{{block "description" .}}Follow Commonwealth spending from the whole Budget down to portfolios, programs, AusTender contracts and grants, and see how much of each is traced to a named supplier or recipient.{{end}}">
 <meta property="og:type" content="website">

@@ -47,7 +47,7 @@ func TestCachesPagesUntilDatabaseChanges(t *testing.T) {
 		t.Fatalf("second request rendered again (renders = %d)", next.n)
 	}
 	get(c, "/entity/1?sort=size")
-	get(c, "/entity/1", "HX-Request", "true", "HX-Target", "x")
+	get(c, "/entity/1", "HX-Request", "true", "HX-Target", "div#x")
 	if next.n != 3 {
 		t.Errorf("query string and htmx target should be cached apart: renders = %d, want 3", next.n)
 	}

@@ -5,7 +5,7 @@ sits inside a known whole-of-government total, and every box shows how much of i
 
 ## Stack and conventions
 
-- Go (stdlib `net/http` router, Go 1.22+ patterns), `html/template`, HTMX (self-hosted)
+- Go (stdlib `net/http` router, Go 1.22+ patterns), `html/template`, HTMX 4.0.2 (self-hosted)
 - SQLite with sqlc-generated query code
 - Developed on Windows in VS Code; deployed to Debian (Linode) behind Caddy, run by systemd,
   CI/CD via GitHub Actions

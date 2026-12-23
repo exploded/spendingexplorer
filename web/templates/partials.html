@@ -64,7 +64,7 @@
 {{end}}
 {{end}}
 
-{{define "pagelink"}}<a href="{{.URL}}" rel="{{.Rel}}" hx-get="{{.URL}}" hx-target="#{{.Target}}" hx-select="#{{.Target}}" hx-swap="outerHTML show:#{{.Target}}:top" hx-push-url="true">{{.Label}}</a>{{end}}
+{{define "pagelink"}}<a href="{{.URL}}" rel="{{.Rel}}" hx-get="{{.URL}}" hx-target="#{{.Target}}" hx-select="#{{.Target}}" hx-swap="outerHTML show:top showTarget:#{{.Target}}" hx-push-url="true">{{.Label}}</a>{{end}}
 
 {{/* pager follows a list that a pager splits into pages: where this page
    sits in the list, links to its neighbours, and the whole list as CSV. */}}
